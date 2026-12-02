@@ -149,7 +149,15 @@
   </a>
 </p>
 
-[![NeonMC23's GitHub badges](https://gitshine.com/badges/NeonMC23)](https://gitshine.com/stats/NeonMC23#badges)
+<p align="center">
+  <a href="https://gitshine.com/badges/NeonMC23">
+    <img
+      src="https://gitshine.com/badges/NeonMC23"
+      width="100%"
+      alt="Neon's GitHub Badges"
+    </img>
+  </a>
+</p>
 
 <p align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
