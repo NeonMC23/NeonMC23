@@ -139,23 +139,27 @@
 
 ### GitHub Statistics
 
-<p align="center">
-  <a href="https://gitshine.com/stats/NeonMC23">
-    <img
-      src="https://gitshine.com/card/NeonMC23?theme=dark"
-      width="92%"
-      alt="Neon's GitHub Statistics"
-    />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://gitshine.com/stats/NeonMC23">
+        <img
+          src="https://gitshine.com/card/NeonMC23?theme=dark"
+          width="100%"
+          alt="Neon's GitHub Statistics"
+        />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs?username=NeonMC23&layout=compact&langs_count=6&bg_color=1C1C1C&title_color=FF66C4&text_color=E5E7EB&hide_border=true"
+        width="100%"
+        alt="Neon's Top Languages"
+      />
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs?username=NeonMC23&layout=donut&langs_count=8&bg_color=1C1C1C&title_color=FF66C4&text_color=E5E7EB&hide_border=true"
-    width="75%"
-    alt="Neon's Language Distribution"
-  />
-</p>
 
 <p align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
