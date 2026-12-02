@@ -140,14 +140,6 @@
 ### GitHub Statistics
 
 <p align="center">
-  <img
-    src="https://contribkit.app/user/NeonMC23.svg?palette=rosepine&shape=square&background=%231C1C1C"
-    width="92%"
-    alt="Neon's GitHub Contribution Calendar"
-  />
-</p>
-
-<p align="center">
   <a href="https://gitshine.com/stats/NeonMC23">
     <img
       src="https://gitshine.com/card/NeonMC23?theme=dark"
@@ -155,6 +147,14 @@
       alt="Neon's GitHub Statistics"
     />
   </a>
+</p>
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=NeonMC23&layout=donut&langs_count=8&bg_color=1C1C1C&title_color=FF66C4&text_color=E5E7EB&hide_border=true"
+    width="75%"
+    alt="Neon's Language Distribution"
+  />
 </p>
 
 <p align="center">
