@@ -170,11 +170,11 @@
 </p>
 
 <p align="center">
-  <a href="https://gitshine.com/badges/NeonMC23">
+  <a href="https://gitshine.com/card/NeonMC23?layout=week">
     <img
-      src="https://gitshine.com/badges/NeonMC23"
-      width="92%"
-      alt="Neon's GitHub Badges"
+      src="https://gitshine.com/card/NeonMC23?layout=week"
+      width="100%"
+      alt="Neon's GitHub Week"
     </img>
   </a>
 </p>
