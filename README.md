@@ -149,6 +149,8 @@
   </a>
 </p>
 
+[![NeonMC23's GitHub badges](https://gitshine.com/badges/NeonMC23)](https://gitshine.com/stats/NeonMC23#badges)
+
 <p align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
 </p>
