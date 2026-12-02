@@ -159,25 +159,28 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://gitshine.com/card/NeonMC23?layout=languages">
-    <img
-      src="https://gitshine.com/card/NeonMC23?layout=languages"
-      width="100%"
-      alt="Neon's GitHub Languages"
-    </img>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://gitshine.com/card/NeonMC23?layout=week">
-    <img
-      src="https://gitshine.com/card/NeonMC23?layout=week"
-      width="100%"
-      alt="Neon's GitHub Week"
-    </img>
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://gitshine.com/card/NeonMC23?layout=languages">
+        <img
+          src="https://gitshine.com/card/NeonMC23?layout=languages"
+          width="100%"
+          alt="Neon's GitHub Languages"
+        />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://gitshine.com/card/NeonMC23?layout=week">
+        <img
+          src="https://gitshine.com/card/NeonMC23?layout=week"
+          width="100%"
+          alt="Neon's GitHub Week"
+        />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
