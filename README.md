@@ -160,6 +160,26 @@
 </p>
 
 <p align="center">
+  <a href="https://gitshine.com/card/NeonMC23?layout=languages">
+    <img
+      src="https://gitshine.com/card/NeonMC23?layout=languages"
+      width="100%"
+      alt="Neon's GitHub Languages"
+    </img>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://gitshine.com/badges/NeonMC23">
+    <img
+      src="https://gitshine.com/badges/NeonMC23"
+      width="92%"
+      alt="Neon's GitHub Badges"
+    </img>
+  </a>
+</p>
+
+<p align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
 </p>
 
