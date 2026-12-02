@@ -153,7 +153,7 @@
   <a href="https://gitshine.com/badges/NeonMC23">
     <img
       src="https://gitshine.com/badges/NeonMC23"
-      width="100%"
+      width="92%"
       alt="Neon's GitHub Badges"
     </img>
   </a>
