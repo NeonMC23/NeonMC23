@@ -150,15 +150,6 @@
 </p>
 
 <p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs?username=NeonMC23&layout=compact&langs_count=6&bg_color=1C1C1C&title_color=FF66C4&text_color=E5E7EB&hide_border=true"
-    width="75%"
-    alt="Neon's Top Languages"
-  />
-</p>
-
-
-<p align="center">
   <img src="./assets/section-divider.svg" width="100%" alt="" />
 </p>
 
