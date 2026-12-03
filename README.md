@@ -316,7 +316,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/section-divider.svg" width="100%" alt="" />
+  <img src="./assets/section-divider.svg" width="100%" alt="Section Divider" />
 </p>
 
 <p align="center">
