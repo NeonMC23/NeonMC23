@@ -1,4 +1,4 @@
-²<p align="center">
+<p align="center">
   <img
     src="./assets/banner.svg"
     width="100%"
