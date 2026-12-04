@@ -137,7 +137,7 @@
   <img src="./assets/section-divider.svg" width="100%" alt="" />
 </p>
 
-### GitHub Statistics :
+### GitHub Statistics
 
 <p align="center">
   <a href="https://gitshine.com/stats/NeonMC23">
