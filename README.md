@@ -1,4 +1,4 @@
-<p align="center">
+²<p align="center">
   <img
     src="./assets/banner.svg"
     width="100%"
@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/section-divider.svg" width="100%" alt="" />
+  <img src="./assets/section-divider.svg" width="100%" alt="Section Divider" />
 </p>
 
 ### Tech & Tools
