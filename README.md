@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>Building software. Exploring ideas. Understanding systems.</strong>
+  <strong>/Building software. Exploring ideas. Understanding systems./</strong>
 </p>
 
 <p align="center">
