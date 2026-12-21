@@ -9,7 +9,7 @@
 <p align="center">
   <strong>Building software. Exploring ideas. Understanding systems.</strong>
 </p>
-
+.
 <p align="center">
   <a href="https://github.com/NeonMC23?tab=repositories">
     <img
